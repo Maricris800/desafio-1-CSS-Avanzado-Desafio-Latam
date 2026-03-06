@@ -1,0 +1,138 @@
+body{
+    
+    font-family: Arial, sans-serif;
+    
+}
+
+.main-container {
+    display:flex;
+    flex-direction: row;
+}
+
+.contacts{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  
+    background-color: white;
+    border: black solid 1px;
+    width: 300px;
+}
+
+.main-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+    background-color: #f5f5f4;
+    border: black solid 1px;
+    width: 100%;
+}
+
+.main-section h1{
+    font-size: 48px;
+    margin-bottom: 0;
+}
+
+.main-section-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    line-height: 30px;    
+    
+}
+
+.user-data{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;    
+    background-color: white;
+    border: black solid 1px;
+    width: 300px;
+}
+
+.user-info{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-info p{
+    font-size: 12px;
+}
+
+.user-name-status{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start; 
+    margin: 0;
+    
+}
+
+.user-status{
+    margin-top: -10px;
+}
+
+.menu-chat-icons{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px; 
+    gap: 5px;   
+}
+
+.new-chat{
+    display: flex;   
+    justify-content: center;
+    align-items: center;    
+    background-color: white;
+    border: black solid 1px;
+    width: 300px;
+    height: 100px;
+    margin: 0;
+}
+
+.btn-new-chat{
+    width: 70%;
+    height: 40px;
+    background-color: skyblue;
+    color: white;
+    border: none;    
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-list{
+    margin-top: -3.5px;
+    margin-bottom: -3.5px;
+}
+
+.contact-list li{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;    
+    background-color: white;
+    border: black solid 1px;
+    width: 300px;
+    height: 100px;
+    list-style-type: none;
+    margin-left: -41px;
+    
+    
+}
+
+.contact-list p{
+    font-size: 12px;
+}
+
+.contact-list img{
+    margin-left: -110px;
+} 
+
